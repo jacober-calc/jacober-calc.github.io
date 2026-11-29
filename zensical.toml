@@ -1,12 +1,45 @@
 [project]
-site_name = "Blog32"
+site_name = "Notes from the Stack"
 site_description = "Calculator projects, notes, and articles."
 site_url = "https://jacober-calc.github.io/"
 repo_url = "https://github.com/jacober-calc/jacober-calc.github.io"
+repo_name = "jacober-calc"
 extra_css = ["stylesheets/manual.css"]
-nav = [{ "Home" = "index.md" }]
+nav = [
+  { "Home" = "index.md" },
+  { "Browse by hardware" = "hardware.md" },
+  { "Browse by category" = "categories.md" },
+  { "Guides" = [
+    { "Overview" = "sections/guides.md" },
+    { "Bringing the RPN stack to the TI-84 Plus CE" = "articles/rpnce-stack-on-the-ce.md" },
+    { "What the last digit on the screen can tell you" = "articles/display-digits-and-working-precision.md" },
+    { "Dates are not decimal numbers" = "articles/dates-are-not-decimal-numbers.md" },
+  ] },
+  { "Experiments" = [
+    { "Overview" = "sections/experiments.md" },
+    { "One equation, four very different behaviours" = "articles/logistic-map-order-and-chaos.md" },
+    { "Higher orbit, slower satellite, longer wait" = "articles/circular-orbits-and-altitude.md" },
+    { "A chess position you can send as a number" = "articles/chess960-from-a-number.md" },
+    { "Following 27 through the Collatz sequence" = "articles/collatz-on-the-dm32.md" },
+  ] },
+  { "Development Notes" = [
+    { "Overview" = "sections/development-notes.md" },
+    { "Undo should remember what saved means" = "articles/undo-that-remembers-a-save.md" },
+    { "A graphical worksheet on the DM32" = "articles/sheets47-a-graphical-worksheet.md" },
+    { "A measurement is more than a number" = "articles/a-measurement-is-more-than-a-number.md" },
+  ] },
+]
 
 [project.theme]
 variant = "classic"
 font = false
-features = ["toc.integrate"]
+logo = "images/blog32.svg"
+favicon = "images/blog32.svg"
+features = ["toc.integrate", "navigation.sections"]
+
+[project.theme.palette]
+scheme = "slate"
+primary = "black"
+accent = "orange"
+
+[project.plugins.tags]
