@@ -12,6 +12,7 @@ Package download caching is disabled.
 - `.venv/`: Zensical, pip, and Python dependencies.
 - `.local/`: tool caches, configuration, state, and temporary downloads.
 - `.cache/`: Zensical's project build cache, if generated.
+- `.testcontent/`: ignored test articles, assets, metadata, and standalone preview.
 - `site/`: generated website output.
 - `docs/`: Markdown pages, articles, and images.
 - `zensical.toml`: site settings and navigation.
@@ -76,21 +77,18 @@ single category's navigation group and overview. Do not add subject, software,
 project, or free-form tags such as RPN, rpnCE, or Sheets47. Every displayed
 hardware tag and category must be a link to its browse destination.
 
-The **Test article** note is reserved for explicitly requested test posts. The
-current ten-post layout corpus has `test_article: true` in front matter.
-Ordinary posts omit that flag and have no test note in either their homepage
-date column or article header. Do not copy the `article-entry__status` or
-`article-label` markers when creating an ordinary post from a sample.
+Ordinary posts have no **Test article** note or `test_article` flag. Add test
+markers only when the user explicitly requests test content.
 
 ## Navigation sections
 
 Articles are grouped by purpose using native navigation sections:
 
-| Section | Purpose | Current test corpus |
-| --- | --- | --- |
-| Guides | Step-by-step operating help | 3 articles: dates, precision, and the rpnCE introduction |
-| Experiments | Reproducible calculations and reference results | 4 articles: Collatz, Chess960, orbits, and the logistic map |
-| Development Notes | Design, implementation, and validation notes | 3 articles: unit values, the Sheets47 worksheet, and undo history |
+| Section | Purpose |
+| --- | --- |
+| Guides | Step-by-step operating help |
+| Experiments | Reproducible calculations and reference results |
+| Development Notes | Design, implementation, and validation notes |
 
 Each section has an overview page under `docs/sections/`. The native
 `navigation.sections` feature groups an Overview link and the section's articles
@@ -152,39 +150,38 @@ in `docs/index.md`; update them to match article front matter when editing the
 homepage summaries. The single category link is independent of hardware tags;
 do not add plain-text subject labels.
 
-## Test articles
+## Empty site and first post
 
-Ten sample articles populate the homepage, section overviews, native hardware
-listings, navigation, and search. All ten are labelled **Test article**. Their
-publishing dates are deliberately simulated layout fixtures, distributed at
-varied intervals between **1 September and 29 November 2026**, with the homepage
-and category overviews ordered newest first. They are not historical release or
-validation dates. Project sources were reviewed on 29 November 2026.
+The homepage and category overviews are prepared for new content. Replace the
+homepage's `article-index__empty` block with the first article entry. Replace the
+empty message on its category overview, add the article to that navigation
+section, and remove the empty message from `docs/hardware.md` when adding the
+first hardware-tagged post. Keep the native tag-listing directive in place.
 
-| Fixture date | Article | Formatting demonstrated |
-| --- | --- | --- |
-| 29 Nov | [Undo should remember what saved means](docs/articles/undo-that-remembers-a-save.md) | State-transition table, host screenshot, tabs, expandable memory note, and checklist |
-| 12 Nov | [A graphical worksheet on the DM32](docs/articles/sheets47-a-graphical-worksheet.md) | Screenshot tabs, worksheet example, SVG architecture diagram, and reusable diagram source |
-| 4 Nov | [A measurement is more than a number](docs/articles/a-measurement-is-more-than-a-number.md) | Unit-aware arithmetic table, screenshot, error tabs, and conceptual value representation |
-| 29 Oct | [One equation, four very different behaviours](docs/articles/logistic-map-order-and-chaos.md) | Plot, comparison table, iteration tabs, Decimal code, and downloadable reference iterates |
-| 21 Oct | [Higher orbit, slower satellite, longer wait](docs/articles/circular-orbits-and-altitude.md) | Two-hardware comparison, formulas, plot, result table, and CSV download |
-| 13 Oct | [Bringing the RPN stack to the TI-84 Plus CE](docs/articles/rpnce-stack-on-the-ce.md) | Calculation walkthrough, tabs, still screenshot, expandable animation, and result report |
-| 2 Oct | [A chess position you can send as a number](docs/articles/chess960-from-a-number.md) | Decode diagram, compact output tables, tabs, and all 960 reference positions as CSV |
-| 27 Sep | [What the last digit on the screen can tell you](docs/articles/display-digits-and-working-precision.md) | Three hardware tags, screenshot, format tabs, and a Decimal precision example |
-| 13 Sep | [Following 27 through the Collatz sequence](docs/articles/collatz-on-the-dm32.md) | Physical keys, LCD results, tables, tabs, warning, plot, Python, footnote, and CSV download |
-| 1 Sep | [Dates are not decimal numbers](docs/articles/dates-are-not-decimal-numbers.md) | Two hardware tags, key sequence, date and time tables, tabs, and a range note |
+The publishing date must agree between front matter, the article header, and its
+homepage entry. Show only linked hardware tags and one linked category. Keep
+ordinary posts free of test markers.
 
-Each article links to the public project documentation supporting it.
-The Sheets47 article distinguishes the design baseline on `main` from development
-on `dev`, and identifies the screenshots as host output. Images are copied from
-the existing project repositories except the simplified architecture SVG, which
-is drawn for the article. `docs/downloads/collatz-reference.csv` contains the five
-worked reference cases; it is published with the site and explicitly included in
-Git. Additional CSV files provide circular-orbit reference calculations, logistic
-iterates, and all 960 Chess960 arrangements. These are independently generated
-reference data, not hardware captures. New images reuse the corresponding
-projects' existing figures and screenshots, with credit in the articles.
-No extra browser scripts or remote diagram services are required.
+## Local test-content archive
+
+`.testcontent/` preserves the ten layout-test posts and their images/downloads
+under the original `docs/` structure, with the metadata needed to recreate their
+dates, hardware tags, categories, homepage, and section lists. It also holds a
+snapshot of the theme and a separate `zensical.toml`. The directory is ignored
+by Git and sits outside production `docs/`; normal builds and deployments use
+the empty production shell and do not include this archive.
+
+Preview the archived test site using the existing installation:
+
+```sh
+./site.sh serve -f .testcontent/zensical.toml --dev-addr 0.0.0.0:8003
+```
+
+Open `http://<computer-IP>:8003/`. The archive builds into `.testcontent/site/`;
+the normal production output remains `site/`. To test a later stylesheet change,
+copy `docs/stylesheets/manual.css` to the matching path under `.testcontent/docs/`
+before starting that preview. See `.testcontent/README.md` for the archive layout
+and verification instructions. Keep test material outside production sources.
 
 ## Article formatting
 

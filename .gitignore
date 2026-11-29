@@ -222,6 +222,8 @@ __marimo__/
 # Repository-local tool caches and temporary files
 /.local/
 
+# Local test-content archive; never include in production or Git.
+/.testcontent/
+
 # Published article reference data, rather than downloaded tool packages.
 !/docs/downloads/
-!/docs/downloads/collatz-reference.csv

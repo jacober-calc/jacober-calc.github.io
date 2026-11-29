@@ -9,14 +9,15 @@
   Homepage `article-topics` lists contain hardware links and one category link,
   with no unlinked labels. Article headers link to the category; native hardware
   tags link to the hardware index.
-- The current ten-post layout corpus is explicitly test content, with
-  `test_article: true` in front matter. Only these fixtures, or further test posts
-  explicitly requested by the user, carry the "Test article" note in their
-  homepage date column and article header. Ordinary posts omit the flag and both
-  markers. Do not copy sample `article-entry__status` or `article-label` markers
-  into ordinary posts.
-- Test publishing dates are deliberately distributed from 1 September through
-  29 November 2026 for layout review. Keep front-matter dates, visible article
-  dates, and homepage dates consistent, with the homepage ordered newest first.
-  These fixture dates do not establish historical release or validation dates.
+- Ordinary posts have no "Test article" note and omit the `test_article` flag.
+  Add test posts, `article-entry__status` notes, or `article-label` markers only
+  when explicitly requested by the user.
+- Keep front-matter publishing dates, visible article dates, and homepage dates
+  consistent. Order the homepage and category overviews newest first.
+- Replace the empty-state messages on the homepage, the relevant category
+  overview, and hardware index when adding the first post. Preserve the native
+  hardware tag-listing directive.
+- Keep archived test content under the Git-ignored `.testcontent/` directory.
+  Use its separate configuration for test builds/previews; do not restore it to
+  production `docs/` or add it to production navigation unless explicitly asked.
 - Follow the established layout and authoring instructions in `README.md`.
