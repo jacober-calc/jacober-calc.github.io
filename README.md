@@ -1,8 +1,9 @@
 # Notes from the Stack
 
-A standard MkDocs document site at <https://jacober-calc.github.io/> using the
-built-in theme. MkDocs creates navigation automatically from the Markdown files
-in `docs/`, with the homepage first and other documents sorted by filename.
+A standard MkDocs document site at <https://jacober-calc.github.io/> using
+Material for MkDocs with its dark Slate palette. MkDocs creates navigation
+automatically from the Markdown files in `docs/`, with the homepage first and
+other documents sorted by filename.
 
 ## Files
 
@@ -10,7 +11,7 @@ in `docs/`, with the homepage first and other documents sorted by filename.
 docs/index.md       Homepage
 docs/               Markdown documents, images, and downloads
 mkdocs.yml          Site settings
-requirements.txt    MkDocs version
+requirements.txt    MkDocs and theme versions
 ```
 
 ## Clone and write
@@ -57,7 +58,7 @@ in `.github/workflows/publish.yml`; generated HTML is ignored by Git.
 
 ## Optional local preview
 
-With Python installed:
+With Python 3.11 or newer installed:
 
 ```sh
 python3 -m venv .venv
