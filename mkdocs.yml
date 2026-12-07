@@ -1,5 +1,5 @@
-site_name: Notes from the Stack
-site_description: Calculator documents and notes.
+site_name: jacober-calc's Notebook
+site_description: Programming and calculator documents and notes.
 site_url: https://jacober-calc.github.io/
 
 theme:
