@@ -1,4 +1,4 @@
-# chomebox github notes
+# github notes
 
 Git, shortcuts and backup for this machine.
 
@@ -49,35 +49,11 @@ git config --global --list                      # check
 
 Settings live in `~/.gitconfig`. Noreply address is at github.com/settings/emails.
 
-### SSH key
-
-```sh
-ssh-keygen -t ed25519 -C "chromebox"            # Enter for default path
-cat ~/.ssh/id_ed25519.pub                       # add at github.com/settings/ssh/new
-ssh -T git@github.com                           # "Hi jacober-calc! ..."
-```
-
-- GitHub host fingerprint: `SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU`
-- Auth is this key: `~/.ssh/id_ed25519` (private, never share) checked against
-  the `.pub` on GitHub. Works for every repo on the account, from any network.
-- Revoke: delete the key at github.com/settings/keys.
-- New machine = new key. Don't copy keys between machines.
-
 ### Port 22 blocked
 
 ```sh
 ssh -T -p 443 git@ssh.github.com                # test
 ```
-
-If that works, add to `~/.ssh/config`:
-
-```
-Host github.com
-  Hostname ssh.github.com
-  Port 443
-  User git
-```
-
 ---
 
 ## How it moves
