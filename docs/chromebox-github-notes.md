@@ -319,7 +319,7 @@ Edit the lists at the top: `micro backup.sh`. Commit after changing it.
 - Missing paths are skipped.
 - `EXCLUDES`: never copied (`id_*` keys, `ssh_host_*_key`, `*.pem`, `*.key`,
   `.env`, `shadow`, `.bash_history`, `.venv`, `node_modules`, micro backups).
-- `MAX_SIZE=5M`: bigger files skipped.
+- `MAX_SIZE=15M`: bigger files skipped.
 - `DEST="$HOME/github/chromebox-backup"`.
 
 Default home: `.bashrc .bash_aliases .profile .gitconfig .selected_editor
