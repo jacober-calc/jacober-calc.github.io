@@ -3,8 +3,10 @@
 A site of articles and notes about topics of my own choosing.
 
 ## Recent Articles
-[The Purpose - Personal](the-purpose.md)
-[Github Notes - Personal](github-notes.md)
+
+- [bash Files Notes - Programming](bash-files.md)
+- [The Purpose - Personal](the-purpose.md)
+- [Github Notes - Personal](github-notes.md)
 
 ## Disclaimer
 
