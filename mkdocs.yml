@@ -6,3 +6,11 @@ theme:
   name: material
   palette:
     scheme: slate
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - toc.follow
+    - toc.integrate # (1)!
+    - navigation.top
+    
