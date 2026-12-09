@@ -6,11 +6,11 @@ hide:
 
 This is a note for information about solar times in my local region (Vancouver Island, Canada).
 
-# Methodology
+## Methodology
 
 I use a .pg5 program on my DM32 calculator by Swissmicros which runs on the DMCP5 software platform. This program has been designed to provide accurate and timely data from the Nautical Almanaic based on positional data supplied by the user. There are also modules for tides and current stations which I have loaded with points around Vancouver Island. I use this program for all time and position references for all astro bodies in this note. The information can be verified with any online web service providing similar accurate alamanic data.
 
-# December 2026 Solar Times
+## December 2026 Solar Times
 
 The timezone juridictional region of British Columbia is unique this year as the time has remained in DST over the fall season and is set to remain in this state indefintately. This means that the province as a whole is one hour behind typical PST (-8 GMT). The current proper zone for the region is -7 GMT with some areas in the province in -6 GMT or -8 GMT (which yes, is very confusing). At least my area is with the majority of the province in -7 GMT or Mountain Time.
 
