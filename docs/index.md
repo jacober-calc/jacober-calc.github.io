@@ -4,18 +4,11 @@ hide:
 ---
 # jacober-calc's Notebook
 
-A site of files on any topic of my choosing. Welcome.
-
-## Recent Files
-
-- [Terry A. Davis - WORK IN PROGRESS](terry-davis.md)
-- [bash Files Notes - Programming](bash-files.md)
-- [The Purpose - Personal](the-purpose.md)
-- [Github Notes - Personal](github-notes.md)
+A site of files on any topic of my choosing. **Welcome**.
 
 ## Navigation
 
-I have disabled most of the sidebar and inter-file navigation via a sidebar. This is my own minimalistic preference. You can see a list of recent files from this index page and you can also see a list of files from the stack menu on the top left. As more files are added I will design a better sidebar navigation feature, but this system will remain in place for now.
+I have disabled most of the sidebar and inter-file navigation via a sidebar. This is my own minimalistic preference. You can see a list of files from the stack menu on the top left. As more files are added I will design a better sidebar navigation feature, but this system will remain in place.
 
 ## Disclaimer
 
