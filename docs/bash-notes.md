@@ -1,8 +1,8 @@
 ---
-hide
+hide:
   - navigation
 ---
-# Getting the Most Out of .bashrc and .bash_aliases
+# Notes on bash Files
 
 If you run Ubuntu Server on an older laptop or a repurposed Chromebook, you 
 spend most of your time in the terminal. A little work on your shell 
