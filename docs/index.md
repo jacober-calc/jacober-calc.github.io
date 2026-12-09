@@ -8,7 +8,7 @@ A site of files on any topic of my choosing. Welcome.
 
 ## Recent Files
 
-- [Terry A. Davis](terry-davis.md)
+- [Terry A. Davis - WORK IN PROGRESS](terry-davis.md)
 - [bash Files Notes - Programming](bash-files.md)
 - [The Purpose - Personal](the-purpose.md)
 - [Github Notes - Personal](github-notes.md)
