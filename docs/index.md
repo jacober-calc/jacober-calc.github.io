@@ -1,3 +1,7 @@
+---
+hide:
+  - navigation
+---
 # Notes from the Stack
 
 A site of articles and notes about topics of my own choosing.
