@@ -11,3 +11,6 @@ theme:
 
 nav:
   - Home: index.md
+  - bash Notes: bash-files.md
+  - The Purpose: the-purpose.md
+  - Github Notes: github-notes.md
