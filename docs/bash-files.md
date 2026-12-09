@@ -1,3 +1,7 @@
+---
+hide
+  - navigation
+---
 # Getting the Most Out of .bashrc and .bash_aliases
 
 If you run Ubuntu Server on an older laptop or a repurposed Chromebook, you 

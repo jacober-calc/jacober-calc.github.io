@@ -2,15 +2,20 @@
 hide:
   - navigation
 ---
-# Notes from the Stack
+# jacober-calc's Notebook
 
-A site of articles and notes about topics of my own choosing.
+A site of files on any topic of my choosing. Welcome.
 
-## Recent Articles
+## Recent Files
 
+- [Terry A. Davis](terry-davis.md)
 - [bash Files Notes - Programming](bash-files.md)
 - [The Purpose - Personal](the-purpose.md)
 - [Github Notes - Personal](github-notes.md)
+
+## Navigation
+
+I have disabled most of the sidebar and inter-file navigation via a sidebar. This is my own minimalistic preference. You can see a list of recent files from this index page and you can also see a list of files from the stack menu on the top left. As more files are added I will design a better sidebar navigation feature, but this system will remain in place for now.
 
 ## Disclaimer
 
