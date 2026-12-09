@@ -1,14 +1,7 @@
-# Notes from the Stack
+# jacober-calc.github.io
 
-A standard MkDocs document site at <https://jacober-calc.github.io/> using
-Material for MkDocs with its dark Slate palette. MkDocs creates navigation
-automatically from the Markdown files in `docs/`, with the homepage first and
-other documents sorted by filename.
+[A standard mkdocs site hosted by Github](jacober-calc.github.io). The site uses the Materials theme and is supported via this repository. What makes the entire project unique is the use of purely terminal based hardware to support documentation.
 
-## Files
+## Content and Purpose
 
-```text
-docs/index.md       Homepage
-docs/               Markdown documents, images, and downloads
-mkdocs.yml          Site settings
-requirements.txt    MkDocs and theme version
+There isn't really any purpose to the site overall. It is meant to teach me more about how git works on my system and how to work more efficiently within the terminal environment. In terms of content I do intend to share about this learning process and about interesting things that I come into contact with along the way.
