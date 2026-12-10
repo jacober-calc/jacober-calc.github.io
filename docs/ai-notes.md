@@ -22,6 +22,8 @@ The article comes from openAI so I mean take that for whatever it is worth. But 
 
 In light of Microsoft's recent statement calling for controls over AI use and development, Anthropic has said that it is taking steps to block Claude from being used to crack security systems online. This is not the first time the models have been updated to expand cyber-security safeguards, according to Anthropic, Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2 all had updates.
 
+- [AI safety can't wait- We need bold action now to protect the public (microsoft.com)](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait)
+
 The main concern is the ability of AI models to be employed by malicious actors to break crytographic algorithms. HN remains skeptical of it all. Anthropic can do whatever it wants to limit use of Claude, there will always be another model that will not have the security measures in place that can be used. If not openly, than weak enough to be hacked by someone who needs the information. Regulatory capture seems to be theme of this game.
 
 RELATED: [Updates to our Usage Policy and cyber safeguards for cryptanalysis (claude.com)](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
