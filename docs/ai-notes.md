@@ -38,6 +38,10 @@ This was a really good piece about web design and how LLMs have influenced recen
 
 This was well worth the read and pretty much how I feel about the whole issue right now. *THIS IS RELATED TO THE CRYPTOGRAPHY LINKS ABOVE.*
 
+- [The political economy of multi-agent governance (anthropic.com)](https://www.anthropic.com/research/multi-agent-governance)
+
+This was a particularly interesting research report from the Anthropic team. I am going to try to scrape these research pieces as best that I can for this note.
+
 ## Personal Disclaimer
 
 The author has a subscription to Anthropic Claude AI and openAI ChatGPT. Although I am probably not using either service to its full potential.
