@@ -1,6 +1,7 @@
 site_name: jacober-calc's Notebook
 site_description: Programming and calculator documents and notes.
 site_url: https://jacober-calc.github.io/
+repo_url: https://github.com/jacober-calc/jacober-calc.github.io
 
 theme:
   name: material
@@ -10,7 +11,7 @@ theme:
     - toc.integrate
 
 nav:
-  - Homepage: index.md
+  - HOME: index.md
   - bash Notes: bash-notes.md
   - The Purpose: the-purpose.md
   - Github Notes: github-notes.md
@@ -19,3 +20,4 @@ nav:
   - AI Notes: ai-notes.md
   - Nvidia Notes: nvidia-notes.md
   - Hacker Notes: hacker-notes.md
+  - Drone Notes: drone-notes.md

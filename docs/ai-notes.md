@@ -52,6 +52,12 @@ Huge fear of mine is having critical files get deleted by an LLM while I am usin
 
 - [AL Probably Didn't Delete My Home Directory (ironrook.ai)](https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory)
 
+**11 DECEMBER 2026**
+
+In response to announcements from major LLMs companies regarding regulations for crypto research.
+
+- [A Statement from Cryptography Researchers (cryptography-letter.ai)](https://cryptography-letter.ai)
+
 ## Personal Disclaimer
 
 The author has a subscription to Anthropic Claude AI and openAI ChatGPT. Although I am probably not using either service to its full potential.
