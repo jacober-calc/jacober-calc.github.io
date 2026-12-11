@@ -23,7 +23,7 @@ Today, 9 December 2026, the sun will begin to sun earlier in the evening. This c
 ## December 2026
 
 | DEC | SR | MD | SS | DL |
-|----:|---:|---:|---:|---:|
+|-----:|-----:|-----:|-----:|-----:|
 | 1 | 0844 | 1303 | 1721 | 8:37
 | 2 | 0845 | 1303 | 1720 | 8:35
 | 3 | 0847 | 1303 | 1720 | 8:33
