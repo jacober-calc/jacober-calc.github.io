@@ -42,6 +42,16 @@ This was well worth the read and pretty much how I feel about the whole issue ri
 
 This was a particularly interesting research report from the Anthropic team. I am going to try to scrape these research pieces as best that I can for this note.
 
+**10 DECEMBER 2026**
+
+This one is light-hearted and immediately made me think of all of the times I have made garbled, non-sensical prompts to a LLM through my iPhone and its famous keyboard issues.
+
+- [ChatGPT spots man is having stroke in chat about tech support (bbc.com)](https://www.bbc.com/news/articles/ckpdw3zzvg26o)
+
+Huge fear of mine is having critical files get deleted by an LLM while I am using VS Code and getting a little too clicky and confident in my work. This piece is good because it provides some solutions to these fears. I should look into this *Docker* application.
+
+- [AL Probably Didn't Delete My Home Directory (ironrook.ai)](https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory)
+
 ## Personal Disclaimer
 
 The author has a subscription to Anthropic Claude AI and openAI ChatGPT. Although I am probably not using either service to its full potential.
