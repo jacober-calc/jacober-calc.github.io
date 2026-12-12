@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 #AI Notes
 
 This is a document that will keep notes for AI. It is a living document in every sense of the word.

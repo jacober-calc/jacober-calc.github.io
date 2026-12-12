@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # Notes on bash Files
 
 If you run Ubuntu Server on an older laptop or a repurposed Chromebook, you 

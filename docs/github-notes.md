@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # github notes
 
 Git, shortcuts and backup for this machine.

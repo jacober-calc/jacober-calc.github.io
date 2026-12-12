@@ -1,8 +1,3 @@
----
-hide:
-  - navigation
----
-
 # Terry A. Davis
 
 Lately I have been doing some reading and watching of Terry A. Davis who was an electrical engineer and computer programmer who wrote TempleOS, a public domain operating system, written in a programming language he also developed called HolyC.

@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # Sun Time Notes
 
 This is a note for information about solar times in my local region (Vancouver Island, Canada).

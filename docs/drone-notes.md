@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # Drone Notes
 
 Notes on drone stuff I find interesting.

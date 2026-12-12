@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # Hacker Notes
 
 Notes on hacking. Nothing in here should be taken particularly seriously.

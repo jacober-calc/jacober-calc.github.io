@@ -38,6 +38,9 @@ theme:
     - search.suggest
     - search.highlight
     - toc.follow
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
 
 nav:
   - HOME: index.md

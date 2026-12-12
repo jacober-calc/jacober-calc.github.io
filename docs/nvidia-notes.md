@@ -1,7 +1,3 @@
----
-hide:
-  - navigation
----
 # Nvidia Notes
 
 A document on the Nvidia scandal and notes/links on the subject.
