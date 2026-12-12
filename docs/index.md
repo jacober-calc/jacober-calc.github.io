@@ -1,3 +1,7 @@
+---
+hide:
+  - toc
+---
 # jacober-calc's Notebook
 
 A site of files on any topic of my choosing. **Welcome**.

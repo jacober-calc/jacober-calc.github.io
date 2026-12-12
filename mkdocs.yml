@@ -43,8 +43,8 @@ theme:
     - navigation.top
 
 nav:
-  - HOME: index.md
-  - bash Notes: bash-notes.md
+  - Homepage: index.md
+  - BASH Notes: bash-notes.md
   - The Purpose: the-purpose.md
   - Github Notes: github-notes.md
   - Terry A. Davis: terry-davis.md
