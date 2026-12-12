@@ -27,8 +27,8 @@ theme:
       toggle:
         icon: material/toggle-switch-off-outline
         name: Switch to light mode
-  primary: deep orange
-  accent: blue
+    primary: 'deep orange'
+    accent: 'blue'
   font:
     text: 'Figtree'
     code: 'DM Mono'
