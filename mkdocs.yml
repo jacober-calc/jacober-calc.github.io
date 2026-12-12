@@ -5,11 +5,37 @@ repo_url: https://github.com/jacober-calc/jacober-calc.github.io
 
 theme:
   name: material
-  palette:
-    scheme: slate
-  features:
-    - toc.integrate
+  theme:
+  logo: material/notebook
+  palette: 
 
+    # Palette toggle for automatic mode
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+    - scheme: default
+      toggle:
+        icon: material/toggle-switch 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+    - scheme: slate
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to light mode
+  primary: deep orange
+  accent: blue
+  font:
+    text: 'Figtree'
+    code: 'DM Mono'
+  features:
+    - search.suggest
+    - search.highlight
+    - toc.
 nav:
   - HOME: index.md
   - bash Notes: bash-notes.md
@@ -21,3 +47,6 @@ nav:
   - Nvidia Notes: nvidia-notes.md
   - Hacker Notes: hacker-notes.md
   - Drone Notes: drone-notes.md
+
+plugins:
+  - search
