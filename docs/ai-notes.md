@@ -4,7 +4,7 @@ This is a document that will keep notes for AI. It is a living document in every
 
 ## Interesting Links
 
-**9 DECEMBER 2026**
+### December 2026
 
 - [State of AI, 2026 (openrouter.ai)](https://www.openroute.ai/state-of-ai/2026)
 
@@ -38,8 +38,6 @@ This was well worth the read and pretty much how I feel about the whole issue ri
 
 This was a particularly interesting research report from the Anthropic team. I am going to try to scrape these research pieces as best that I can for this note.
 
-**10 DECEMBER 2026**
-
 This one is light-hearted and immediately made me think of all of the times I have made garbled, non-sensical prompts to a LLM through my iPhone and its famous keyboard issues.
 
 - [ChatGPT spots man is having stroke in chat about tech support (bbc.com)](https://www.bbc.com/news/articles/ckpdw3zzvg26o)
@@ -48,11 +46,13 @@ Huge fear of mine is having critical files get deleted by an LLM while I am usin
 
 - [AL Probably Didn't Delete My Home Directory (ironrook.ai)](https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory)
 
-**11 DECEMBER 2026**
-
 In response to announcements from major LLMs companies regarding regulations for crypto research.
 
 - [A Statement from Cryptography Researchers (cryptography-letter.ai)](https://cryptography-letter.ai)
+
+- [AI si writing the equivalent of the public internet every 15 days (sid.ai)](https://www.sid.ai/research/llm-output-vs-human-text)
+
+This was a particularly interesting article. I am debating perhaps writing an end of the year essay on AI use given these reports now accumulating on this note.
 
 ## Personal Disclaimer
 
