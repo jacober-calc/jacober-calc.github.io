@@ -7,3 +7,5 @@ These first two links are related. The first about whether your child could be a
 - [Is Your Son a Computer Hacker? (web.archive.net)](https://web.archive.org/web/20040611051253/http://www.adequacy.org/public/stories/2001.12.2.42056.2147.html)
 
 - [Is Your Son an Open Source AI Hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+
+This may not be directly related to hacking but it is about using computers and the social community which was was what the term hacker was for, so I will share it here: [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
