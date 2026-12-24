@@ -54,6 +54,14 @@ In response to announcements from major LLMs companies regarding regulations for
 
 This was a particularly interesting article. I am debating perhaps writing an end of the year essay on AI use given these reports now accumulating on this note.
 
+Some more from NVIDIA on Christmas Eve: [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+
+From the article:
+
+“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.
+
+He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.
+
 ## Personal Disclaimer
 
 The author has a subscription to Anthropic Claude AI and openAI ChatGPT. Although I am probably not using either service to its full potential.
